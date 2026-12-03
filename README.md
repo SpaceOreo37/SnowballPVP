@@ -13,6 +13,10 @@ and be the last one standing on the leaderboard.
 ![Physics](https://img.shields.io/badge/Physics-cannon--es-orange)
 ![Vibe Jam 2025](https://img.shields.io/badge/Vibe%20Jam-2025-ff69b4)
 
+### [▶ Play now at sportsduel.app](https://sportsduel.app)
+
+No download or account needed. Open the link, type a name and start throwing.
+
 </div>
 
 <!-- Tip: drop a screenshot or GIF of a fight at public/assets/screenshot.png and uncomment the line below. -->
@@ -25,7 +29,7 @@ and be the last one standing on the leaderboard.
 - [Features](#features)
 - [Controls](#controls)
 - [How a match works](#how-a-match-works)
-- [Quick start](#quick-start)
+- [Run it yourself](#run-it-yourself)
 - [Playing with friends](#playing-with-friends)
 - [Project structure](#project-structure)
 - [How it works](#how-it-works)
@@ -71,7 +75,9 @@ and be the last one standing on the leaderboard.
 
 There's no timer and no round end: it's a free-for-all that keeps going for as long as people are connected.
 
-## Quick start
+## Run it yourself
+
+Just want to play? Go to **[sportsduel.app](https://sportsduel.app)**. These steps are for running your own copy, for example to change the game.
 
 **You'll need** [Node.js](https://nodejs.org/) (v16 or newer) and npm.
 
@@ -98,10 +104,12 @@ PORT=8080 npm start
 
 ## Playing with friends
 
-Every browser tab connected to the same server is in the same game.
+The easiest way is to send your friends **[sportsduel.app](https://sportsduel.app)**: everyone who opens it joins the same arena.
+
+If you're running your own server, every browser tab connected to it is in the same game.
 
 - **Same Wi-Fi:** start the server, find your computer's local IP address (for example `192.168.1.20`), and have your friends open `http://192.168.1.20:3000`.
-- **Over the internet:** deploy it to any host that runs Node.js and supports WebSockets (Render, Railway, Fly.io and similar all work). The server reads `PORT` from the environment, so you usually don't need to change anything.
+- **Over the internet:** to host your own copy, deploy it to any host that runs Node.js and supports WebSockets (Render, Railway, Fly.io and similar all work). The server reads `PORT` from the environment, so you usually don't need to change anything.
 - **Testing on your own:** open two browser windows side by side and fight yourself.
 
 ## Project structure
